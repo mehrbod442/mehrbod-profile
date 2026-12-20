@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b17">
+<meta name="description" content="Mehrbod Shadmehri — AI, Machine Learning and Biomedical Signal Processing researcher focused on EEG, neural signals, BCI and intelligent systems.">
+<title>Mehrbod Shadmehri | AI & Biomedical Signal Processing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#070b17;--panel:#10182a;--panel2:#0c1323;--text:#edf4ff;--muted:#9aa9c2;--cyan:#55e6dc;--blue:#6e9bff;--violet:#b28cff;--line:rgba(150,180,230,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 10%,rgba(73,104,211,.16),transparent 34%),radial-gradient(ellipse at 10% 50%,rgba(38,196,184,.09),transparent 32%),var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(125,160,220,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(125,160,220,.12) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:500 13px 'DM Mono',monospace;letter-spacing:.12em;color:var(--cyan)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:12px}.navlinks a:hover{color:var(--cyan)}
+.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;padding:75px 0 85px}.eyebrow{font:12px 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--cyan)}h1{font-size:clamp(46px,6.2vw,76px);line-height:1.06;letter-spacing:-.06em;margin:23px 0 18px;font-weight:800}.gradient{background:linear-gradient(100deg,#f4f7ff 5%,#8cece3 48%,#8daeff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.role{font-size:18px;color:#c8d5ec;font-weight:600;max-width:620px}.intro{color:var(--muted);font-size:15px;max-width:630px;margin:22px 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{padding:12px 18px;border-radius:10px;font-size:13px;font-weight:700;border:1px solid var(--line);transition:.25s}.btn.primary{background:linear-gradient(110deg,var(--cyan),#8db5ff);color:#07111e;border:0}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #0006}.meta{display:flex;gap:25px;margin-top:36px;color:var(--muted);font:11px 'DM Mono',monospace;letter-spacing:.06em}.meta span:before{content:"✳";color:var(--cyan);margin-right:8px}
+.visual{position:relative;min-height:440px;display:grid;place-items:center}.orb{position:absolute;width:min(390px,85vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(64,224,212,.13),rgba(67,113,210,.08) 48%,transparent 70%);border:1px solid rgba(105,210,226,.22);box-shadow:0 0 100px rgba(60,190,200,.12),inset 0 0 70px rgba(95,139,255,.1);animation:float 7s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;inset:9%;border:1px solid rgba(116,164,255,.23);border-radius:50%;transform:rotateX(68deg) rotateZ(25deg)}.orb:after{inset:18%;transform:rotateX(68deg) rotateZ(-40deg);border-color:rgba(85,230,220,.25)}@keyframes float{50%{transform:translateY(-12px) scale(1.02)}}
+.signal-card{position:relative;width:min(440px,100%);padding:22px;border:1px solid rgba(120,170,220,.25);border-radius:18px;background:linear-gradient(145deg,rgba(18,31,53,.92),rgba(8,15,29,.88));box-shadow:0 25px 90px #0008;backdrop-filter:blur(16px)}.card-top{display:flex;justify-content:space-between;color:var(--muted);font:10px 'DM Mono',monospace;letter-spacing:.1em}.live{color:var(--cyan)}.live:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--cyan);margin-right:7px;box-shadow:0 0 12px var(--cyan)}.signal-title{font-size:18px;font-weight:800;margin:18px 0 2px}.signal-sub{font:10px 'DM Mono',monospace;color:var(--muted)}.wave{width:100%;height:145px;margin:15px 0 7px}.wave path{fill:none;stroke:url(#wavegrad);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease-in-out infinite alternate}.wave .thin{stroke:rgba(108,154,255,.45);stroke-width:1}.wave .gridline{stroke:rgba(155,185,225,.12);stroke-width:1;stroke-dasharray:3 7}@keyframes draw{to{stroke-dashoffset:0}}.signal-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:10px;background:#ffffff08;border:1px solid #ffffff0c;border-radius:9px}.stat b{display:block;font:16px 'DM Mono',monospace;color:var(--cyan)}.stat small{color:var(--muted);font-size:9px;letter-spacing:.07em}
+.floating{position:absolute;padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:#101a2de8;color:#dceaff;font:10px 'DM Mono',monospace;box-shadow:0 10px 35px #0006}.f1{top:10%;right:-2%}.f2{bottom:12%;left:-3%}.f3{top:48%;right:-8%}
+section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:34px}.kicker{font:11px 'DM Mono',monospace;color:var(--cyan);letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.04em;margin:10px 0 0}.section-head p{max-width:430px;color:var(--muted);font-size:13px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile{padding:23px;border-radius:15px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(18,29,49,.86),rgba(10,17,31,.8));transition:.25s;min-height:210px}.tile:hover{transform:translateY(-5px);border-color:rgba(85,230,220,.45);box-shadow:0 18px 40px #0004}.tile .icon{font-size:23px;color:var(--cyan)}.tile h3{font-size:17px;margin:14px 0 8px}.tile p{font-size:12px;color:var(--muted);margin:0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.tag{font:10px 'DM Mono',monospace;padding:6px 9px;border-radius:6px;background:#ffffff08;border:1px solid #ffffff12;color:#b9cbe6}
+.focus{display:grid;grid-template-columns:1fr 1fr;gap:18px}.focusbox{padding:27px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#111d31,#0a1221)}.focusbox h3{font-size:20px;margin:0 0 10px}.focusbox p{font-size:13px;color:var(--muted);margin:0}.focusbox ul{padding-left:18px;color:#c6d4e9;font-size:12px}.focusbox li{padding:4px 0}.focusbox.neural{border-color:rgba(85,230,220,.25)}.focusbox.compiler{border-color:rgba(178,140,255,.25)}.focusbox.compiler .icon{color:var(--violet)}
+.approach{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:2px solid var(--cyan);padding:17px 15px;background:#ffffff05;border-radius:0 0 10px 10px}.step b{font:11px 'DM Mono',monospace;color:var(--cyan)}.step h4{font-size:14px;margin:8px 0}.step p{font-size:11px;color:var(--muted);margin:0}
+.cta{padding:45px;border:1px solid rgba(85,230,220,.25);border-radius:18px;background:radial-gradient(ellipse at 90% 0%,rgba(85,230,220,.13),transparent 45%),#10192b;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:clamp(25px,4vw,38px);letter-spacing:-.04em;margin:0 0 8px}.cta p{color:var(--muted);font-size:13px;margin:0}
+footer{padding:30px 0 42px;color:var(--muted);font:10px 'DM Mono',monospace;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:65px 0 45px;gap:10px}.visual{min-height:400px}.grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:14px}.approach{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:68px}.navlinks{gap:12px;font-size:10px}.navlinks a:nth-child(2){display:none}.hero{padding-top:50px}.role{font-size:16px}.meta{gap:12px;flex-wrap:wrap}.visual{min-height:350px}.signal-card{padding:16px}.f1{right:0}.f2{left:0}.f3{right:-1%}.grid,.focus{grid-template-columns:1fr}.tile{min-height:0}.approach{grid-template-columns:1fr 1fr}.cta{padding:26px;display:block}.cta .btn{display:inline-block;margin-top:20px}footer{display:block}footer span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#top">MS / RESEARCH PROFILE</a>
+  <nav class="navlinks"><a href="#research">Research</a><a href="#interests">Interests</a><a href="#approach">Approach</a><a href="#contact">Connect</a></nav>
+</header>
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">AI · Neural Signals · Intelligent Systems</div>
+      <h1>Mehrbod<br><span class="gradient">Shadmehri</span></h1>
+      <div class="role">AI & Biomedical Signal Processing Researcher</div>
+      <p class="intro">Exploring how Artificial Intelligence can turn complex physiological and neural signals into meaningful information — supporting intelligent analysis, healthcare innovation, and next-generation neurotechnology.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/mehrbod-shadmehri-aiandbiomedicalsignalprocessingjunior/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        <a class="btn" href="#research">Explore research interests ↓</a>
+      </div>
+      <div class="meta"><span>AI & MACHINE LEARNING</span><span>BIOMEDICAL SIGNALS</span><span>NEUROENGINEERING</span></div>
+    </div>
+    <div class="visual" aria-label="Abstract EEG signal visualization">
+      <div class="orb"></div>
+      <div class="floating f1">EEG / NEURAL DATA</div><div class="floating f2">SIGNAL → FEATURES → INSIGHT</div><div class="floating f3">AI × HEALTHCARE</div>
+      <div class="signal-card">
+        <div class="card-top"><span>NEURAL SIGNAL MONITOR</span><span class="live">SIGNAL ACTIVE</span></div>
+        <div class="signal-title">A window into brain activity</div><div class="signal-sub">ILLUSTRATIVE EEG-INSPIRED WAVEFORM · NOT REAL PATIENT DATA</div>
+        <svg class="wave" viewBox="0 0 400 145" preserveAspectRatio="none" role="img" aria-label="Decorative EEG-like waveform">
+          <defs><linearGradient id="wavegrad"><stop stop-color="#55e6dc"/><stop offset="1" stop-color="#8daeff"/></linearGradient></defs>
+          <path class="gridline" d="M0 25H400M0 72H400M0 119H400M50 0V145M100 0V145M150 0V145M200 0V145M250 0V145M300 0V145M350 0V145"/>
+          <path class="thin" d="M0 72 Q15 62 30 72 T60 72 T90 72 T120 72 T150 72 T180 72 T210 72 T240 72 T270 72 T300 72 T330 72 T360 72 T400 72"/>
+          <path d="M0 75 C12 68 18 82 28 75 S44 67 52 76 S66 88 76 73 S91 63 100 75 S114 87 124 73 S139 57 148 76 S162 92 172 74 S187 66 196 75 S210 84 220 72 S236 60 244 76 S258 89 268 74 S282 63 292 75 S306 85 316 73 S330 61 340 76 S354 88 364 73 S382 65 400 74"/>
+        </svg>
+        <div class="signal-stats"><div class="stat"><b>EEG</b><small>NEURAL SIGNALS</small></div><div class="stat"><b>AI</b><small>INTELLIGENT MODELS</small></div><div class="stat"><b>BCI</b><small>BRAIN INTERFACES</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="research">
+    <div class="section-head"><div><div class="kicker">01 / Research direction</div><h2>From biological signals<br>to intelligent insight.</h2></div><p>My central interest is the intersection of computational intelligence, signal processing, and biomedical applications — with a particular emphasis on neural data and EEG.</p></div>
+    <div class="grid">
+      <article class="tile"><div class="icon">⌁</div><h3>Biomedical Signal Processing</h3><p>Analysis and interpretation of physiological signals to uncover patterns and clinically meaningful information.</p><div class="tagrow"><span class="tag">EEG</span><span class="tag">ECG</span><span class="tag">EMG</span><span class="tag">EOG</span><span class="tag">PPG</span><span class="tag">fNIRS</span></div></article>
+      <article class="tile"><div class="icon">◉</div><h3>AI · Machine Learning · Deep Learning</h3><p>Developing intelligent approaches for representation learning, pattern recognition, classification, and predictive modeling.</p><div class="tagrow"><span class="tag">ML</span><span class="tag">Deep Learning</span><span class="tag">Feature Learning</span></div></article>
+      <article class="tile"><div class="icon">∿</div><h3>Neural Signal Processing</h3><p>Understanding brain activity through signal analysis, neural dynamics, and computational methods.</p><div class="tagrow"><span class="tag">EEG Analysis</span><span class="tag">Brain Signals</span><span class="tag">Neuroscience</span></div></article>
+      <article class="tile"><div class="icon">⌘</div><h3>Brain–Computer Interfaces</h3><p>Exploring systems that translate neural activity into useful commands, representations, and assistive technologies.</p><div class="tagrow"><span class="tag">BCI</span><span class="tag">Neural Decoding</span><span class="tag">Neuroprosthetics</span></div></article>
+      <article class="tile"><div class="icon">⟡</div><h3>Reinforcement Learning</h3><p>Learning adaptive decision-making strategies and exploring deep reinforcement learning in intelligent systems.</p><div class="tagrow"><span class="tag">RL</span><span class="tag">Deep RL</span><span class="tag">Adaptive Systems</span></div></article>
+      <article class="tile"><div class="icon">⟠</div><h3>Intelligent Compiler Design</h3><p>Applying AI and reinforcement learning to compiler optimization, code transformation, and adaptive compilation.</p><div class="tagrow"><span class="tag">Compiler Design</span><span class="tag">Code Optimization</span><span class="tag">AI-driven Compilers</span></div></article>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="section-head"><div><div class="kicker">02 / Focus areas</div><h2>Two connected directions.<br>One computational mindset.</h2></div><p>Biomedical and neural signal processing is my primary research direction. Intelligent compilers remain an additional area of technical curiosity.</p></div>
+    <div class="focus">
+      <div class="focusbox neural"><div class="icon" style="color:var(--cyan);font-size:24px">⌁</div><h3>Neural & Biomedical Intelligence</h3><p>Using computational methods to study complex biological signals and build systems that can support medical and neuroengineering applications.</p><ul><li>EEG preprocessing, analysis, and feature extraction</li><li>Signal representation and pattern recognition</li><li>Classification and intelligent modeling</li><li>BCI, neural decoding, and neuroprosthetics</li><li>AI for healthcare-related problems</li></ul></div>
+      <div class="focusbox compiler"><div class="icon" style="font-size:24px">⟠</div><h3>AI-powered Compiler Systems</h3><p>Investigating how learning-based methods can make compilation more adaptive, efficient, and intelligent.</p><ul><li>Intelligent compiler architecture</li><li>Machine learning-based optimization</li><li>Reinforcement learning for code optimization</li><li>Adaptive compilation strategies</li><li>Intelligent code transformation</li></ul></div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="section-head"><div><div class="kicker">03 / Research workflow</div><h2>Curiosity, rigor, experimentation.</h2></div><p>I am interested in the full path from raw data to reliable computational models — not just applying algorithms, but understanding the signal and the problem.</p></div>
+    <div class="approach">
+      <div class="step"><b>01 — UNDERSTAND</b><h4>Signal & problem</h4><p>Study the physiological source, data characteristics, and the real-world question.</p></div>
+      <div class="step"><b>02 — PREPARE</b><h4>Preprocessing</h4><p>Clean, transform, segment, and represent data appropriately.</p></div>
+      <div class="step"><b>03 — MODEL</b><h4>Learn patterns</h4><p>Explore features, machine learning, deep learning, and intelligent models.</p></div>
+      <div class="step"><b>04 — EVALUATE</b><h4>Test & interpret</h4><p>Experiment carefully, evaluate generalization, and seek meaningful insight.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cta"><div><div class="kicker">OPEN TO RESEARCH & COLLABORATION</div><h2>Let’s connect ideas to impact.</h2><p>Interested in AI, biomedical signals, EEG, BCI, neuroscience, or intelligent systems?</p></div><a class="btn primary" href="https://www.linkedin.com/in/mehrbod-shadmehri-aiandbiomedicalsignalprocessingjunior/" target="_blank" rel="noopener">View LinkedIn profile ↗</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 MEHRBOD SHADMEHRI</span><span>ARTIFICIAL INTELLIGENCE · BIOMEDICAL SIGNAL PROCESSING · NEUROENGINEERING</span></footer>
+</body>
+</html>
